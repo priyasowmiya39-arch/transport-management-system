@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- GLOBAL NAVBAR -->
+    <div class="nav">
+        <div class="logo">Digital</div>
+
+        <div class="menu">
+            <a href="/register-page">Home</a>
+            <a href="/aboutus-page">About us</a>
+            <a href="/blog-page">Blog</a>
+            <a href="/price-page">Pricing</a>
+        </div>
+    </div>
+
+    <!-- LEFT SIDE -->
+    <div class="left">
+
+        <h1 class="heading">
+            Artificial Intelligence Driving Results For The Travel Industry
+        </h1>
+
+        <p class="subtext">
+            Welcome back! Please login to your account.
+        </p>
+
+        <form method="POST" action="/login">
+
+            <input type="email" name="email" placeholder="Email Address" required>
+
+            <input type="password" name="password" placeholder="Password" required>
+
+            <button class="btn-primary" type="submit">Login</button>
+
+            <button class="btn-secondary" type="button"
+                onclick="window.location.href='/register-page'">
+                Sign Up
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="right">
+        <img src="{{ url_for('static', filename='images/clip-message-sent.png') }}" alt="illustration">
+    </div>
+
+</div>
+
+</body>
+</html>

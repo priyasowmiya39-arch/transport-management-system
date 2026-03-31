@@ -1,0 +1,210 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* MAIN LAYOUT */
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* LEFT SIDE */
+.left {
+    width: 50%;
+    padding: 60px;
+}
+
+/* NAVBAR */
+.nav {
+    position: absolute;
+    top: 30px;
+    left: 60px;
+    right: 60px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #3751FE;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+}
+
+/* TEXT */
+.heading {
+    font-size: 32px;
+    font-weight: bold;
+    color: #3751FE;
+    margin-bottom: 15px;
+}
+
+.subtext {
+    color: rgba(0,0,0,0.6);
+    margin-bottom: 30px;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* INPUT */
+input {
+    padding: 12px;
+    border: 1px solid #C1BBBB;
+    border-radius: 5px;
+}
+
+/* BUTTONS */
+.btn-primary {
+    background: #3751FE;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-secondary {
+    background: white;
+    border: 1px solid #3751FE;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* RIGHT SIDE */
+.right {
+    width: 50%;
+    height: 100vh;
+    background: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.right img {
+    width: 80%;
+}
+
+select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* MAP FULL SCREEN */
+#map {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100%;
+    z-index: 1;
+}
+
+/* TOP BAR */
+.top-bar {
+    position: absolute;
+    top: 20px;
+    left: 30px;
+    right: 30px;
+    z-index: 2;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+/* BOOKING PANEL */
+.booking-panel {
+    position: absolute;
+    bottom: 20px;
+    left: 30px;
+    width: 320px;
+    z-index: 2;
+
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+/* INPUT */
+.booking-panel input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+/* TRANSPORT BUTTONS */
+.transport-options {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+}
+
+.transport-options button {
+    padding: 8px;
+    border: none;
+    background: #eee;
+    border-radius: 8px;
+}
+
+/* BOOK BUTTON */
+.book-btn {
+    width: 100%;
+    padding: 12px;
+    background: #3751FE;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+
+#map {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100%;
+    z-index: 1;
+}
+
+.booking-panel {
+    position: absolute;
+    bottom: 20px;
+    left: 30px;
+    width: 300px;
+    z-index: 2;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.transport-options {
+    display: flex;
+    justify-content: space-between;
+}

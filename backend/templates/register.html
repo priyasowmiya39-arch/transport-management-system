@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- NAVBAR -->
+    <div class="nav">
+        <div class="logo">Digital</div>
+
+        <div class="menu">
+            <a href="/">Home</a>
+            <a href="#">About us</a>
+            <a href="#">Blog</a>
+            <a href="#">Pricing</a>
+        </div>
+    </div>
+
+    <!-- LEFT SIDE -->
+    <div class="left">
+
+        <h1 class="heading">
+            Create Your Account
+        </h1>
+
+        <p class="subtext">
+            Join us and explore smart transport solutions.
+        </p>
+
+        <!-- REGISTER FORM -->
+        <form method="POST" action="/register">
+
+            <input type="text" name="name" placeholder="Full Name" required>
+
+            <input type="email" name="email" placeholder="Email Address" required>
+
+            <input type="tel" name="phone" placeholder="Phone Number" required>
+
+            <input type="password" name="password" placeholder="Password" required>
+
+            <select name="role" required>
+                <option value="">Select Role</option>
+                <option value="customer">Customer</option>
+                <option value="driver">Driver</option>
+            </select>
+
+            <button class="btn-primary" type="submit">Register</button>
+
+            <button class="btn-secondary" type="button"
+                onclick="window.location.href='/'">
+                Back to Login
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="right">
+        <img src="{{ url_for('static', filename='images/clip-message-sent.png') }}" alt="illustration">
+    </div>
+
+</div>
+
+</body>
+</html>
